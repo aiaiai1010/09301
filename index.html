@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>スマートフォン姿勢判定（ログ対応版）</title>
+  <title>スマートフォン姿勢判定（1）</title>
   <style>
     :root { --w: 240px; --h: 320px; }
     body { font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans JP", "Apple Color Emoji", "Segoe UI Emoji";
@@ -564,7 +564,7 @@
       for (let i=0;i<n;i++){
         const x = padL + i*(barW+barGap);
         const h = Math.round(innerH * data[i]/100);
-        const y = padT + innerH - h;
+        const y = padT ;
         ctx.fillRect(x, y, barW, h);
         if (h>14){
           ctx.fillStyle = '#111';
@@ -633,6 +633,7 @@
   </script>
 </body>
 </html>
+
 
 
 
