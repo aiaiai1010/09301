@@ -32,7 +32,7 @@
 </head>
 <body>
   <header>
-    <h1>スマートフォン姿勢判定 <span class="badge">1</span></h1>
+    <h1>スマートフォン姿勢判定 <span class="badge">3</span></h1>
   </header>
 
   <main>
@@ -564,7 +564,7 @@
       for (let i=0;i<n;i++){
         const x = padL + i*(barW+barGap);
         const h = Math.round(innerH * data[i]/100);
-        const y = padT ;
+        const y = padT + innerH - h;
         ctx.fillRect(x, y, barW, h);
         if (h>14){
           ctx.fillStyle = '#111';
@@ -633,6 +633,7 @@
   </script>
 </body>
 </html>
+
 
 
 
