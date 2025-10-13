@@ -309,7 +309,7 @@
       const saved = loadCalibration();
       if (saved) {
         PARAMS.calibYdiff = saved.y; PARAMS.calibNoseZ = saved.z;
-        setWarning(false, '測定中...（キャリブ済）');
+        setWarning(false, '測定中...');
       } else {
         setWarning(false, '測定中...');
       }
@@ -633,4 +633,5 @@
   </script>
 </body>
 </html>
+
 
